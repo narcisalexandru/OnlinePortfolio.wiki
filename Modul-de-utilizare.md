@@ -1,3 +1,3 @@
-**Modul de utilizare și funcționalitățile proiectului**
+# Modul de utilizare și funcționalitățile proiectului
 
 Accesând pagina principală, poți naviga către secțiunea Explore, unde ai posibilitatea de a vizualiza toate operele de artă disponibile sau de a selecta un anumit artist/i pentru a vedea lucrările acestuia/acestora. De asemenea, ai opțiunea de a adăuga, șterge și modifica operele de artă existente. Dacă artistul dorit nu se află deja în listă, poți bifa caseta de selectare (checkbox) și adăuga un artist nou, completând informațiile relevante în câmpurile de text disponibile.
